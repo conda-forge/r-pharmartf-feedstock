@@ -3,7 +3,7 @@
 
 package:
   name: r-pharmartf
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 2eb082ad88bcfc17bd6a08e2e937142feb054ed59a8839305fd5540a3dc926c0
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
